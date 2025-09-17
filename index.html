@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="project.css">
+</head>
+<body>
+    <header>
+        STUDY PLANNER AND SMART NOTES
+    </header>
+    <div class="container">
+        <section id="study-planner">
+            <h2>Study Planner</h2>
+            <input type="time" id="scheduleTime">
+            <input type="text" id="scheduleSubject" placeholder="Enter Subject">
+            <button onclick="addSchedule()">Add Schedule</button>
+            <ul id="scheduleList"></ul>
+
+        </section>
+        <section id="Smart-notes">
+            <h2>Smart Notes</h2>
+            <textarea id="notes" placeholder="Write your notes here..."></textarea>
+
+        </section>
+
+        <section id="pomodoro">
+            <h2>Pomodoro Timer</h2>
+            <p id="timer">25:00</p>
+            <button onclick="startTimer()">Start</button>
+            <button onclick="resetTimer()">Reset</button>
+        </section>
+        <script src="project.js"></script>
+
+        <section id="task-tracker">
+            <h2>Task & Assignment Tracker</h2>
+            <input  type="text" id="taskInput" placeholder="Enter your task">
+            <button onclick="addTask()">Add Task</button>
+            <ul id="taskList"></ul>
+
+        </section>
+    </div>
+    
+</body>
+</html>
